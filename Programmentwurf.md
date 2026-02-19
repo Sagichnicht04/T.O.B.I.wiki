@@ -41,6 +41,9 @@
 ## Kapitel 2: Clean Architecture
 
 ### Was ist Clean Architecture?
+Clean Architecture ist für uns: 
+- Eine Ansammlung von gemeinsam festgelegten Prinzipien, damit der Code möglichst homogen ist 
+- Die Einhaltung dieser Prinzipien und Regeln, damit der Code in Zukunft wartbar bleibt auch für neue Personen
 [Allgemeine Beschreibung der Clean Architecture in eigenen Worten]  
 
 ### Analyse der Dependency Rule
